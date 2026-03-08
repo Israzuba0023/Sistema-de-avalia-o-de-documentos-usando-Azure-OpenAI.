@@ -1,0 +1,1 @@
+# Sistema-de-avalia-o-de-documentos-usando-Azure-OpenAI.
